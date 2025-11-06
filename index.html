@@ -3,242 +3,237 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>💰 Jurnal Umum Sederhana & Kuis Akuntansi Dasar</title>
+<title>💰 Jurnal Umum & Kuis Akuntansi Dasar 🎓</title>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet">
 <style>
-    /* ----------------------------------- */
-    /* STYLES DASAR              */
-    /* ----------------------------------- */
-    body {
-        font-family: 'Roboto', sans-serif;
-        margin: 0;
-        padding: 40px 20px;
-        background: linear-gradient(135deg, #e0f7fa 0%, #ffffff 100%);
-        color: #263238;
-        line-height: 1.6;
-        scroll-behavior: smooth;
-    }
-    h1 {
-        font-family: 'Bebas Neue', cursive;
-        text-align: center;
-        color: #004d40;
-        font-size: 3em;
-        letter-spacing: 2px;
-        margin-bottom: 5px;
-        animation: fadeInDown 1s ease-out;
-    }
-    h2 {
-        text-align: center;
-        color: #006064;
-        margin-top: 40px;
-        border-bottom: 3px solid #00bcd4;
-        padding-bottom: 10px;
-        display: block;
-        font-size: 1.8em;
-    }
-    h3 {
-        color: #388e3c;
-        border-left: 5px solid #388e3c;
-        padding-left: 10px;
-        margin-top: 25px;
-        font-size: 1.4em;
-    }
-    .container {
-        max-width: 1000px;
-        margin: 0 auto;
-        background: white;
-        padding: 30px;
-        border-radius: 15px;
-        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-    }
-    
-    /* ----------------------------------- */
-    /* TABLE STYLES              */
-    /* ----------------------------------- */
-    table {
-        width: 100%;
-        border-collapse: collapse;
-        margin: 20px 0;
-        box-shadow: 0 4px 15px rgba(0,0,0,0.05);
-        transition: transform 0.3s ease;
-    }
-    table:hover {
-        transform: translateY(-3px);
-    }
-    th, td {
-        padding: 14px 18px;
-        border: 1px solid #cfd8dc;
-        text-align: left;
-    }
-    th {
-        background: #004d40;
-        color: white;
-        text-transform: uppercase;
-        font-weight: 700;
-        letter-spacing: 0.5px;
-    }
-    tr:nth-child(even) {
-        background: #f5f5f5;
-    }
-    .aset { background-color: #e8f5e9; border-left: 5px solid #4caf50; }
-    .liabilities { background-color: #fff3e0; border-left: 5px solid #ff9800; }
-    .equity { background-color: #e1f5fe; border-left: 5px solid #03a9f4; }
-    .revenue { background-color: #fffde7; border-left: 5px solid #ffeb3b; }
-    .expense { background-color: #fce4ec; border-left: 5px solid #e91e63; }
-    
-    /* ----------------------------------- */
-    /* LIST STYLES               */
-    /* ----------------------------------- */
-    ul {
-        list-style-type: none;
-        padding-left: 0;
-    }
-    ul li {
-        margin-bottom: 8px;
-        background: #f0f4f7;
-        padding: 8px 15px;
-        border-radius: 5px;
-        transition: background 0.2s;
-    }
-    ul li:hover {
-        background: #e0e7ee;
-    }
-    
-    /* ----------------------------------- */
-    /* QUIZ STYLES                */
-    /* ----------------------------------- */
-    .quiz-section {
-        margin-top: 50px;
-        padding: 30px;
-        background: #f8fcfd;
-        border: 2px dashed #00bcd4;
-        border-radius: 10px;
-    }
-    .question {
-        margin-bottom: 25px;
-        padding: 15px;
-        border: 1px solid #cfd8dc;
-        border-radius: 8px;
-        background: white;
-        transition: background 0.3s ease-in-out;
-    }
-    .question:hover {
-        background: #e0f7fa;
-    }
-    .question p {
-        font-weight: bold;
-        color: #00796b;
-        margin-bottom: 10px;
-    }
-    .options label {
-        display: inline-block;
-        margin-right: 20px;
-        cursor: pointer;
-        padding: 8px 12px;
-        border: 1px solid #b2dfdb;
-        border-radius: 5px;
-        transition: background 0.2s, transform 0.2s;
-    }
-    .options label:hover {
-        background: #e0f2f1;
-        transform: scale(1.05);
-    }
-    .options input[type="radio"] {
-        margin-right: 5px;
-        accent-color: #004d40;
-    }
-    .quiz-buttons {
-        text-align: center;
-        margin-top: 30px;
-    }
+/* ---------------------- */
+/* STYLES DASAR 🌈 */
+/* ---------------------- */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 30px 10px;
+    background: linear-gradient(135deg, #b2ebf2 0%, #ffffff 100%);
+    color: #263238;
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+.container {
+    max-width: 1000px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+h1 {
+    font-family: 'Bebas Neue', cursive;
+    text-align: center;
+    color: #004d40;
+    font-size: 3em;
+    letter-spacing: 1.5px;
+    animation: fadeInDown 1s ease-out;
+}
+h2 {
+    text-align: center;
+    color: #006064;
+    margin-top: 40px;
+    border-bottom: 3px solid #00bcd4;
+    padding-bottom: 10px;
+    font-size: 1.8em;
+}
+h3 {
+    color: #388e3c;
+    border-left: 5px solid #388e3c;
+    padding-left: 10px;
+    margin-top: 25px;
+    font-size: 1.3em;
+}
+
+/* ---------------------- */
+/* TABEL 📋 */
+/* ---------------------- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+}
+table:hover { transform: translateY(-3px); }
+th, td {
+    padding: 12px 10px;
+    border: 1px solid #cfd8dc;
+    text-align: left;
+    font-size: 0.95em;
+}
+th {
+    background: #004d40;
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+tr:nth-child(even) { background: #f5f5f5; }
+.aset { background-color: #e8f5e9; border-left: 5px solid #4caf50; }
+.liabilities { background-color: #fff3e0; border-left: 5px solid #ff9800; }
+.equity { background-color: #e1f5fe; border-left: 5px solid #03a9f4; }
+.revenue { background-color: #fffde7; border-left: 5px solid #ffeb3b; }
+.expense { background-color: #fce4ec; border-left: 5px solid #e91e63; }
+
+/* ---------------------- */
+/* DAFTAR 📘 */
+/* ---------------------- */
+ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+ul li {
+    margin-bottom: 8px;
+    background: #f1f8ff;
+    padding: 10px 15px;
+    border-radius: 8px;
+    transition: background 0.3s;
+}
+ul li:hover {
+    background: #e0f7fa;
+}
+
+/* ---------------------- */
+/* KUIS 🧠 */
+/* ---------------------- */
+.quiz-section {
+    margin-top: 50px;
+    padding: 25px;
+    background: #f8fcfd;
+    border: 2px dashed #00bcd4;
+    border-radius: 12px;
+}
+.question {
+    margin-bottom: 25px;
+    padding: 15px;
+    border: 1px solid #cfd8dc;
+    border-radius: 8px;
+    background: white;
+}
+.question:hover { background: #e0f7fa; }
+.question p {
+    font-weight: bold;
+    color: #00796b;
+    margin-bottom: 10px;
+}
+.options label {
+    display: inline-block;
+    margin-right: 20px;
+    cursor: pointer;
+    padding: 8px 12px;
+    border: 1px solid #b2dfdb;
+    border-radius: 5px;
+    transition: background 0.2s, transform 0.2s;
+}
+.options label:hover {
+    background: #e0f2f1;
+    transform: scale(1.05);
+}
+.options input[type="radio"] {
+    margin-right: 5px;
+    accent-color: #004d40;
+}
+
+/* ---------------------- */
+/* TOMBOL 🔘 */
+/* ---------------------- */
+.quiz-buttons {
+    text-align: center;
+    margin-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+.quiz-buttons button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+#scoreButton { background-color: #4caf50; color: white; }
+#scoreButton:hover { background-color: #388e3c; transform: translateY(-2px); }
+#refreshButton { background-color: #2196f3; color: white; }
+#refreshButton:hover { background-color: #1565c0; transform: translateY(-2px); }
+
+#quizResult {
+    margin-top: 20px;
+    padding: 15px;
+    text-align: center;
+    font-weight: bold;
+    border-radius: 8px;
+    opacity: 0;
+    transition: opacity 0.5s;
+}
+
+/* ---------------------- */
+/* CATATAN 💡 */
+/* ---------------------- */
+.note {
+    font-style: italic;
+    color: #555;
+    margin-top: 20px;
+    padding: 15px;
+    background: #f0f7ff;
+    border-radius: 8px;
+    border-left: 4px solid #42a5f5;
+}
+
+/* ---------------------- */
+/* ANIMASI ✨ */
+/* ---------------------- */
+@keyframes fadeInDown {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.animated-section {
+    animation: fadeInUp 1s ease-out;
+    opacity: 0;
+}
+
+/* ---------------------- */
+/* FOOTER 🌸 */
+/* ---------------------- */
+footer {
+    text-align: center;
+    margin-top: 50px;
+    padding: 15px;
+    font-size: 0.9em;
+    color: #777;
+    border-top: 1px solid #eceff1;
+}
+
+/* ---------------------- */
+/* RESPONSIVE 📱 */
+/* ---------------------- */
+@media (max-width: 768px) {
+    body { padding: 15px; }
+    h1 { font-size: 2.2em; }
+    h2 { font-size: 1.5em; }
+    table, th, td { font-size: 0.85em; }
     .quiz-buttons button {
-        padding: 12px 25px;
-        margin: 0 10px;
-        border: none;
-        border-radius: 25px;
-        font-weight: bold;
-        cursor: pointer;
-        transition: all 0.3s ease;
-        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        width: 100%;
+        font-size: 1em;
     }
-    #scoreButton {
-        background-color: #4caf50;
-        color: white;
-    }
-    #scoreButton:hover {
-        background-color: #388e3c;
-        transform: translateY(-2px);
-    }
-    #refreshButton {
-        background-color: #2196f3;
-        color: white;
-    }
-    #refreshButton:hover {
-        background-color: #1565c0;
-        transform: translateY(-2px);
-    }
-    #quizResult {
-        margin-top: 20px;
-        padding: 15px;
-        text-align: center;
-        font-weight: bold;
-        border-radius: 8px;
-        opacity: 0;
-        transition: opacity 0.5s;
-    }
-    
-    /* ----------------------------------- */
-    /* ANIMASI CSS               */
-    /* ----------------------------------- */
-    @keyframes fadeInDown {
-        from { opacity: 0; transform: translateY(-20px); }
-        to { opacity: 1; transform: translateY(0); }
-    }
-    @keyframes fadeInUp {
-        from { opacity: 0; transform: translateY(20px); }
-        to { opacity: 1; transform: translateY(0); }
-    }
-    .animated-section {
-        animation: fadeInUp 1s ease-out;
-        opacity: 0;
-    }
-    
-    /* ----------------------------------- */
-    /* LAIN-LAIN                 */
-    /* ----------------------------------- */
-    .note {
-        font-style: italic;
-        color: #555;
-        margin-top: 20px;
-        padding: 15px;
-        background: #f0f7ff;
-        border-radius: 8px;
-        border-left: 4px solid #42a5f5;
-        font-weight: 500;
-    }
-    .example-box {
-        background: #ffecb3;
-        padding: 20px;
-        border-radius: 10px;
-        margin: 20px 0;
-        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
-    }
-    .jurnal {
-        font-family: monospace;
-        background: #fff8e1;
-        padding: 10px;
-        border: 1px solid #ffd54f;
-        margin-top: 10px;
-        border-radius: 5px;
-    }
-    footer {
-        text-align: center;
-        margin-top: 50px;
-        padding: 20px;
-        font-size: 0.9em;
-        color: #777;
-        border-top: 1px solid #eceff1;
-    }
+}
+@media (max-width: 480px) {
+    .container { padding: 20px; }
+    h1 { font-size: 1.8em; }
+    h2 { font-size: 1.3em; }
+    ul li { font-size: 0.9em; }
+}
 </style>
 </head>
 <body>
@@ -246,243 +241,161 @@
 <div class="container">
 
     <div class="animated-section">
-        <h1>💰 Jurnal Akuntansi Dasar - Akun & Aturan</h1>
-        <p style="text-align: center;">*Website ini untuk pembelajaran dasar akuntansi khusus sri handayani noob*</p>
+        <h1>💰 Jurnal Akuntansi Dasar 📘</h1>
+        <p style="text-align:center;">🎉 Belajar seru bersama Sri Handayani si Akuntan Noob 💼</p>
         <hr>
     </div>
 
     <div class="animated-section">
-        <h2>A. Daftar Akun Berdasarkan Kelompok 📚</h2>
+        <h2>📚 Daftar Akun Berdasarkan Kelompok</h2>
 
         <h3 class="aset">🟩 ASET (Assets)</h3>
         <ul>
-            <li><b>Aset Lancar:</b> Kas, Bank, Piutang Usaha, Persediaan, Perlengkapan, Sewa Dibayar di Muka, Asuransi Dibayar di Muka</li>
-            <li><b>Aset Tetap:</b> Tanah, Bangunan, Kendaraan, Peralatan, Akumulasi Penyusutan (kontra aset)</li>
+            <li>💵 Kas, 🏦 Bank, 📜 Piutang Usaha, 📦 Persediaan</li>
+            <li>🧾 Perlengkapan, 🏠 Tanah & Bangunan, 🚗 Kendaraan</li>
         </ul>
 
         <h3 class="liabilities">🟧 KEWAJIBAN (Liabilities)</h3>
         <ul>
-            <li><b>Kewajiban Lancar:</b> Utang Usaha, Utang Gaji, Utang Pajak, Pendapatan Diterima di Muka</li>
-            <li><b>Kewajiban Jangka Panjang:</b> Utang Bank, Utang Hipotek, Utang Obligasi</li>
+            <li>💳 Utang Usaha, 🧍‍♂️ Utang Gaji, 💸 Utang Pajak</li>
         </ul>
 
-        <h3 class="equity">🟦 MODAL / EKUITAS (Capital / Equity)</h3>
+        <h3 class="equity">🟦 MODAL / EKUITAS</h3>
         <ul>
-            <li>Modal Pemilik, Prive, Laba Ditahan</li>
+            <li>👩‍💼 Modal Pemilik, 🍩 Prive, 💰 Laba Ditahan</li>
         </ul>
 
         <h3 class="revenue">🟨 PENDAPATAN (Revenue)</h3>
         <ul>
-            <li>Pendapatan Jasa, Penjualan, Pendapatan Sewa, Pendapatan Bunga, Pendapatan Komisi</li>
+            <li>💼 Pendapatan Jasa, 💵 Penjualan, 💬 Pendapatan Komisi</li>
         </ul>
 
         <h3 class="expense">🟥 BEBAN (Expense)</h3>
         <ul>
-            <li>Beban Gaji, Beban Sewa, Beban Listrik, Beban Perlengkapan, Beban Penyusutan, Beban Iklan, Beban Pajak</li>
+            <li>💡 Beban Listrik, 🧾 Beban Gaji, 🏢 Beban Sewa</li>
         </ul>
     </div>
 
     <div class="animated-section">
-        <h2>B. Aturan Dasar Posisi Debit dan Kredit ⚖</h2>
-
+        <h2>⚖️ Aturan Dasar Posisi Debit & Kredit</h2>
         <table>
             <thead>
                 <tr>
                     <th>Kelompok Akun</th>
                     <th>Jika Bertambah (+)</th>
                     <th>Jika Berkurang (-)</th>
-                    <th>Posisi Saldo Normal</th>
+                    <th>Saldo Normal</th>
                 </tr>
             </thead>
             <tbody>
-                <tr class="aset">
-                    <td>🟩 ASET</td>
-                    <td><b>DEBET</b></td>
-                    <td>KREDIT</td>
-                    <td>DEBET</td>
-                </tr>
-                <tr class="liabilities">
-                    <td>🟧 KEWAJIBAN</td>
-                    <td><b>KREDIT</b></td>
-                    <td>DEBET</td>
-                    <td>KREDIT</td>
-                </tr>
-                <tr class="equity">
-                    <td>🟦 MODAL</td>
-                    <td><b>KREDIT</b></td>
-                    <td>DEBET</td>
-                    <td>KREDIT</td>
-                </tr>
-                <tr class="revenue">
-                    <td>🟨 PENDAPATAN</td>
-                    <td><b>KREDIT</b></td>
-                    <td>DEBET</td>
-                    <td>KREDIT</td>
-                </tr>
-                <tr class="expense">
-                    <td>🟥 BEBAN</td>
-                    <td><b>DEBET</b></td>
-                    <td>KREDIT</td>
-                    <td>DEBET</td>
-                </tr>
-                <tr>
-                    <td>⚪ PRIVE</td>
-                    <td><b>DEBET</b></td>
-                    <td>KREDIT</td>
-                    <td>DEBET</td>
-                </tr>
+                <tr class="aset"><td>🟩 ASET</td><td><b>DEBET</b></td><td>KREDIT</td><td>DEBET</td></tr>
+                <tr class="liabilities"><td>🟧 KEWAJIBAN</td><td><b>KREDIT</b></td><td>DEBET</td><td>KREDIT</td></tr>
+                <tr class="equity"><td>🟦 MODAL</td><td><b>KREDIT</b></td><td>DEBET</td><td>KREDIT</td></tr>
+                <tr class="revenue"><td>🟨 PENDAPATAN</td><td><b>KREDIT</b></td><td>DEBET</td><td>KREDIT</td></tr>
+                <tr class="expense"><td>🟥 BEBAN</td><td><b>DEBET</b></td><td>KREDIT</td><td>DEBET</td></tr>
+                <tr><td>⚪ PRIVE</td><td><b>DEBET</b></td><td>KREDIT</td><td>DEBET</td></tr>
             </tbody>
         </table>
 
-        <p class="note">💡 <b>Ingat Jembatan Keledai:</b><br>
-        HARTA, BEBAN, PRIVE → tambah di DEBET<br>
-        UTANG, MODAL, PENDAPATAN → tambah di KREDIT</p>
+        <p class="note">💡 <b>Ingat Jembatan Keledai:</b>  
+        🟩 HARTA, 🟥 BEBAN, ⚪ PRIVE → tambah di <b>DEBET</b>  
+        🟧 UTANG, 🟦 MODAL, 🟨 PENDAPATAN → tambah di <b>KREDIT</b></p>
     </div>
 
     <div class="animated-section quiz-section">
-        <h2>D. Kuis Interaktif: Menguji Aturan Debit Kredit! 🚀</h2>
-        <p style="text-align: center; color: #d32f2f; font-weight: bold;">Pilih A (Debet) atau B (Kredit) untuk posisi akun yang BERTAMBAH.</p>
-        
+        <h2>🧠 Kuis Interaktif Debit & Kredit 🎯</h2>
+        <p style="text-align:center;color:#d32f2f;font-weight:bold;">Pilih jawaban yang benar yuk! 👇</p>
         <form id="quizForm"></form>
-        
-        <div class="quiz-buttons">
-            <button type="button" id="scoreButton">Lihat Skor!</button>
-            <button type="button" id="refreshButton">Soal Baru 🔄</button>
-        </div>
 
+        <div class="quiz-buttons">
+            <button type="button" id="scoreButton">📊 Lihat Skor</button>
+            <button type="button" id="refreshButton">🔄 Soal Baru</button>
+        </div>
         <div id="quizResult"></div>
     </div>
 
-    <footer>
-        MUHAMMAD CHAIRUN NAFI.
-    </footer>
+    <footer>🌟 Dibuat dengan ❤️ oleh <b>Muhammad Chairun Nafi</b> 🌟</footer>
 
 </div>
 
 <script>
-    /* ----------------------------------- */
-    /* JAVASCRIPT CODE (BERSIH)            */
-    /* ----------------------------------- */
-    
-    const allQuestions = [
-        { q: "Kas (Aset) bertambah di...", a: "A" },
-        { q: "Utang Usaha (Kewajiban) bertambah di...", a: "B" },
-        { q: "Modal Pemilik (Ekuitas) bertambah di...", a: "B" },
-        { q: "Beban Gaji (Beban) bertambah di...", a: "A" },
-        { q: "Pendapatan Jasa (Pendapatan) bertambah di...", a: "B" },
-        { q: "Piutang Usaha (Aset) bertambah di...", a: "A" },
-        { q: "Prive (Kontra Ekuitas) bertambah di...", a: "A" },
-        { q: "Utang Bank (Kewajiban) bertambah di...", a: "B" },
-        { q: "Peralatan (Aset) bertambah di...", a: "A" },
-        { q: "Pendapatan Diterima di Muka (Kewajiban) bertambah di...", a: "B" },
-        { q: "Beban Sewa (Beban) bertambah di...", a: "A" },
-        { q: "Akumulasi Penyusutan (Kontra Aset) bertambah di...", a: "B" },
-        { q: "Penjualan (Pendapatan) bertambah di...", a: "B" },
-        { q: "Persediaan (Aset) bertambah di...", a: "A" },
-    ];
+const allQuestions = [
+    { q: "Kas (Aset) bertambah di...", a: "A" },
+    { q: "Utang Usaha (Kewajiban) bertambah di...", a: "B" },
+    { q: "Modal Pemilik (Ekuitas) bertambah di...", a: "B" },
+    { q: "Beban Gaji (Beban) bertambah di...", a: "A" },
+    { q: "Pendapatan Jasa (Pendapatan) bertambah di...", a: "B" },
+    { q: "Piutang Usaha (Aset) bertambah di...", a: "A" },
+    { q: "Prive (Kontra Ekuitas) bertambah di...", a: "A" },
+    { q: "Utang Bank (Kewajiban) bertambah di...", a: "B" },
+    { q: "Peralatan (Aset) bertambah di...", a: "A" },
+    { q: "Beban Sewa (Beban) bertambah di...", a: "A" },
+    { q: "Akumulasi Penyusutan (Kontra Aset) bertambah di...", a: "B" },
+    { q: "Pendapatan Diterima di Muka (Kewajiban) bertambah di...", a: "B" },
+];
+let currentQuestions = [];
+const quizForm = document.getElementById('quizForm');
+const quizResult = document.getElementById('quizResult');
 
-    let currentQuestions = [];
-    const quizForm = document.getElementById('quizForm');
-    const scoreButton = document.getElementById('scoreButton');
-    const refreshButton = document.getElementById('refreshButton');
-    const quizResult = document.getElementById('quizResult');
-
-    function getRandomQuestions(num) {
-        return allQuestions.sort(() => 0.5 - Math.random()).slice(0, num);
-    }
-
-    function renderQuiz() {
-        currentQuestions = getRandomQuestions(10);
-        quizForm.innerHTML = '';
-
-        currentQuestions.forEach((q, index) => {
-            const qElement = document.createElement('div');
-            qElement.classList.add('question');
-            qElement.innerHTML = `
-                <p>Soal ${index + 1}. ${q.q}</p>
-                <div class="options">
-                    <label><input type="radio" name="q${index}" value="A"> A. DEBET</label>
-                    <label><input type="radio" name="q${index}" value="B"> B. KREDIT</label>
-                </div>
-            `;
-            quizForm.appendChild(qElement);
-        });
-
-        quizResult.style.opacity = 0;
-        quizResult.innerHTML = '';
-    }
-
-    function calculateScore() {
-        let score = 0;
-        let allAnswered = true;
-
-        currentQuestions.forEach((q, index) => {
-            const selectedOption = document.querySelector(`input[name="q${index}"]:checked`);
-            const questionElement = document.querySelector(`.question:nth-child(${index + 1})`);
-            
-            questionElement.style.border = '1px solid #cfd8dc';
-
-            if (selectedOption) {
-                if (selectedOption.value === q.a) {
-                    score++;
-                    questionElement.style.border = '2px solid #4caf50';
-                } else {
-                    questionElement.style.border = '2px solid #f44336';
-                }
-            } else {
-                allAnswered = false;
-                questionElement.style.border = '2px dashed #ff9800';
-            }
-        });
-
-        if (!allAnswered) {
-            quizResult.style.backgroundColor = '#fff3e0';
-            quizResult.style.color = '#ff9800';
-            quizResult.innerHTML = '⚠ Belum semua soal dijawab!';
-            quizResult.style.opacity = 1;
-            return;
+function getRandomQuestions(num){ return allQuestions.sort(()=>0.5-Math.random()).slice(0,num); }
+function renderQuiz(){
+    currentQuestions = getRandomQuestions(8);
+    quizForm.innerHTML = '';
+    currentQuestions.forEach((q,i)=>{
+        quizForm.innerHTML += `
+        <div class="question">
+            <p>📘 Soal ${i+1}. ${q.q}</p>
+            <div class="options">
+                <label><input type="radio" name="q${i}" value="A"> A. DEBET 💵</label>
+                <label><input type="radio" name="q${i}" value="B"> B. KREDIT 💳</label>
+            </div>
+        </div>`;
+    });
+    quizResult.style.opacity = 0;
+    quizResult.innerHTML = '';
+}
+function calculateScore(){
+    let score=0, allAnswered=true;
+    currentQuestions.forEach((q,i)=>{
+        const selected=document.querySelector(`input[name="q${i}"]:checked`);
+        const box=document.querySelector(`.question:nth-child(${i+1})`);
+        if(selected){
+            if(selected.value===q.a){ score++; box.style.border="2px solid #4caf50"; }
+            else{ box.style.border="2px solid #f44336"; }
+        }else{
+            allAnswered=false;
+            box.style.border="2px dashed #ff9800";
         }
-
-        const percentage = (score / currentQuestions.length) * 100;
-        let resultText = `🎉 Skor Anda: ${score} / ${currentQuestions.length} (${percentage.toFixed(0)}%) 🎉<br><br>`;
-
-        if (score === currentQuestions.length) {
-            resultText += '🌟 Hebat! Anda menguasai aturan Debit dan Kredit!';
-            quizResult.style.backgroundColor = '#e8f5e9';
-            quizResult.style.color = '#388e3c';
-        } else if (score >= currentQuestions.length * 0.7) {
-            resultText += '👍 Bagus! Tinggal sedikit lagi sempurna.';
-            quizResult.style.backgroundColor = '#e3f2fd';
-            quizResult.style.color = '#1565c0';
-        } else {
-            resultText += '📘 Belajar lagi yuk! Pahami pola akun-akun dasar.';
-            quizResult.style.backgroundColor = '#ffebee';
-            quizResult.style.color = '#c62828';
-        }
-
-        quizResult.style.opacity = 1;
-        quizResult.innerHTML = resultText;
+    });
+    if(!allAnswered){
+        quizResult.style.background="#fff3e0";
+        quizResult.style.color="#ff9800";
+        quizResult.innerHTML="⚠️ Masih ada soal kosong nih!";
+        quizResult.style.opacity=1;
+        return;
     }
-
-    scoreButton.addEventListener('click', calculateScore);
-    refreshButton.addEventListener('click', renderQuiz);
-
-    // Efek animasi scroll muncul
-    const animatedSections = document.querySelectorAll('.animated-section');
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.style.opacity = 1;
-                entry.target.style.animation = "fadeInUp 0.8s ease-out";
-            }
-        });
-    }, { threshold: 0.2 });
-
-    animatedSections.forEach(section => observer.observe(section));
-
-    // Render kuis pertama kali
-    renderQuiz();
+    const pct=(score/currentQuestions.length)*100;
+    let txt=`🎯 Skor Anda: ${score}/${currentQuestions.length} (${pct.toFixed(0)}%)<br>`;
+    if(score===currentQuestions.length){
+        txt+="🌟 Hebat! Kamu menguasai aturan akuntansi!"; quizResult.style.background="#e8f5e9"; quizResult.style.color="#2e7d32";
+    }else if(score>=currentQuestions.length*0.7){
+        txt+="👍 Bagus banget! Tinggal dikit lagi sempurna!"; quizResult.style.background="#e3f2fd"; quizResult.style.color="#1565c0";
+    }else{
+        txt+="📘 Yuk belajar lagi, kamu pasti bisa!"; quizResult.style.background="#ffebee"; quizResult.style.color="#c62828";
+    }
+    quizResult.innerHTML=txt;
+    quizResult.style.opacity=1;
+}
+document.getElementById('scoreButton').addEventListener('click',calculateScore);
+document.getElementById('refreshButton').addEventListener('click',renderQuiz);
+const animatedSections=document.querySelectorAll('.animated-section');
+const observer=new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+        if(e.isIntersecting){ e.target.style.opacity=1; e.target.style.animation="fadeInUp 0.8s ease-out"; }
+    });
+},{threshold:0.2});
+animatedSections.forEach(s=>observer.observe(s));
+renderQuiz();
 </script>
-
 </body>
 </html>
