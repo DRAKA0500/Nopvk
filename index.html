@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>💰 Jurnal Umum Sederhana & Kuis Akuntansi Dasar</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+    /* ----------------------------------- */
+    /* STYLES DASAR              */
+    /* ----------------------------------- */
+    body {
+        font-family: 'Roboto', sans-serif;
+        margin: 0;
+        padding: 40px 20px;
+        background: linear-gradient(135deg, #e0f7fa 0%, #ffffff 100%);
+        color: #263238;
+        line-height: 1.6;
+        scroll-behavior: smooth;
+    }
+    h1 {
+        font-family: 'Bebas Neue', cursive;
+        text-align: center;
+        color: #004d40;
+        font-size: 3em;
+        letter-spacing: 2px;
+        margin-bottom: 5px;
+        /* Animasi Judul */
+        animation: fadeInDown 1s ease-out;
+    }
+    h2 {
+        text-align: center;
+        color: #006064;
+        margin-top: 40px;
+        border-bottom: 3px solid #00bcd4;
+        padding-bottom: 10px;
+        display: inline-block;
+        width: auto;
+        margin-left: auto;
+        margin-right: auto;
+        display: block;
+        font-size: 1.8em;
+    }
+    h3 {
+        color: #388e3c;
+        border-left: 5px solid #388e3c;
+        padding-left: 10px;
+        margin-top: 25px;
+        font-size: 1.4em;
+    }
+    .container {
+        max-width: 1000px;
+        margin: 0 auto;
+        background: white;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    }
+    
+    /* ----------------------------------- */
+    /* TABLE STYLES              */
+    /* ----------------------------------- */
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 20px 0;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        transform: translateY(0);
+        transition: transform 0.3s ease;
+    }
+    table:hover {
+        transform: translateY(-3px);
+    }
+    th, td {
+        padding: 14px 18px;
+        border: 1px solid #cfd8dc;
+        text-align: left;
+    }
+    th {
+        background: #004d40;
+        color: white;
+        text-transform: uppercase;
+        font-weight: 700;
+        letter-spacing: 0.5px;
+    }
+    tr:nth-child(even) {
+        background: #f5f5f5;
+    }
+    .aset { background-color: #e8f5e9; border-left: 5px solid #4caf50; }
+    .liabilities { background-color: #fff3e0; border-left: 5px solid #ff9800; }
+    .equity { background-color: #e1f5fe; border-left: 5px solid #03a9f4; }
+    .revenue { background-color: #fffde7; border-left: 5px solid #ffeb3b; }
+    .expense { background-color: #fce4ec; border-left: 5px solid #e91e63; }
+    
+    /* ----------------------------------- */
+    /* LIST STYLES               */
+    /* ----------------------------------- */
+    ul {
+        list-style-type: none;
+        padding-left: 0;
+    }
+    ul li {
+        margin-bottom: 8px;
+        background: #f0f4f7;
+        padding: 8px 15px;
+        border-radius: 5px;
+        transition: background 0.2s;
+    }
+    ul li:hover {
+        background: #e0e7ee;
+    }
+    
+    /* ----------------------------------- */
+    /* QUIZ STYLES                */
+    /* ----------------------------------- */
+    .quiz-section {
+        margin-top: 50px;
+        padding: 30px;
+        background: #f8fcfd;
+        border: 2px dashed #00bcd4;
+        border-radius: 10px;
+    }
+    .question {
+        margin-bottom: 25px;
+        padding: 15px;
+        border: 1px solid #cfd8dc;
+        border-radius: 8px;
+        background: white;
+        transition: background 0.3s ease-in-out;
+    }
+    .question:hover {
+        background: #e0f7fa;
+    }
+    .question p {
+        font-weight: bold;
+        color: #00796b;
+        margin-bottom: 10px;
+    }
+    .options label {
+        display: inline-block;
+        margin-right: 20px;
+        cursor: pointer;
+        padding: 8px 12px;
+        border: 1px solid #b2dfdb;
+        border-radius: 5px;
+        transition: background 0.2s, transform 0.2s;
+    }
+    .options label:hover {
+        background: #e0f2f1;
+        transform: scale(1.05);
+    }
+    .options input[type="radio"] {
+        margin-right: 5px;
+        accent-color: #004d40;
+    }
+    .quiz-buttons {
+        text-align: center;
+        margin-top: 30px;
+    }
+    .quiz-buttons button {
+        padding: 12px 25px;
+        margin: 0 10px;
+        border: none;
+        border-radius: 25px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+    #scoreButton {
+        background-color: #4caf50;
+        color: white;
+    }
+    #scoreButton:hover {
+        background-color: #388e3c;
+        transform: translateY(-2px);
+    }
+    #refreshButton {
+        background-color: #2196f3;
+        color: white;
+    }
+    #refreshButton:hover {
+        background-color: #1565c0;
+        transform: translateY(-2px);
+    }
+    #quizResult {
+        margin-top: 20px;
+        padding: 15px;
+        text-align: center;
+        font-weight: bold;
+        border-radius: 8px;
+        opacity: 0;
+        transition: opacity 0.5s;
+    }
+    
+    /* ----------------------------------- */
+    /* ANIMASI CSS               */
+    /* ----------------------------------- */
+    @keyframes fadeInDown {
+        from { opacity: 0; transform: translateY(-20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeInUp {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+    .animated-section {
+        animation: fadeInUp 1s ease-out;
+        opacity: 0;
+        /* Ini akan di-set menjadi 1 oleh Intersection Observer di JS */
+    }
+    
+    /* ----------------------------------- */
+    /* LAIN-LAIN                 */
+    /* ----------------------------------- */
+    .note {
+        font-style: italic;
+        color: #555;
+        margin-top: 20px;
+        padding: 15px;
+        background: #f0f7ff;
+        border-radius: 8px;
+        border-left: 4px solid #42a5f5;
+        font-weight: 500;
+    }
+    .example-box {
+        background: #ffecb3;
+        padding: 20px;
+        border-radius: 10px;
+        margin: 20px 0;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    }
+    .jurnal {
+        font-family: monospace;
+        background: #fff8e1;
+        padding: 10px;
+        border: 1px solid #ffd54f;
+        margin-top: 10px;
+        border-radius: 5px;
+    }
+    footer {
+        text-align: center;
+        margin-top: 50px;
+        padding: 20px;
+        font-size: 0.9em;
+        color: #777;
+        border-top: 1px solid #eceff1;
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="animated-section">
+        <h1>💰 Jurnal Akuntansi Dasar - Akun & Aturan</h1>
+        <p style="text-align: center;">*Website ini kusus nggo sri handayani seng paok, noob btw di perkecil set soale nyng males nyusun.</p>
+        <hr>
+    </div>
+
+    <div class="animated-section">
+        <h2>A. Daftar Akun Berdasarkan Kelompok 📚</h2>
+
+        <h3 class="aset">🟩 ASET (Assets) [attachment_0](attachment)</h3>
+        <ul>
+            <li><b>Aset Lancar:</b> Kas, Bank, Piutang Usaha, Persediaan, Perlengkapan, Sewa Dibayar di Muka, Asuransi Dibayar di Muka</li>
+            <li><b>Aset Tetap:</b> Tanah, Bangunan, Kendaraan, Peralatan, Akumulasi Penyusutan (kontra aset)</li>
+        </ul>
+
+        <h3 class="liabilities">🟧 KEWAJIBAN (Liabilities / Payable) </h3>
+        <ul>
+            <li><b>Kewajiban Lancar:</b> Utang Usaha, Utang Gaji, Utang Pajak, Pendapatan Diterima di Muka</li>
+            <li><b>Kewajiban Jangka Panjang:</b> Utang Bank, Utang Hipotek, Utang Obligasi</li>
+        </ul>
+
+        <h3 class="equity">🟦 MODAL / EKUITAS (Capital / Equity) [attachment_1](attachment)</h3>
+        <ul>
+            <li>Modal Pemilik, Prive (Pengambilan Pribadi), Laba Ditahan</li>
+        </ul>
+
+        <h3 class="revenue">🟨 PENDAPATAN (Revenue) </h3>
+        <ul>
+            <li>Pendapatan Jasa, Penjualan, Pendapatan Sewa, Pendapatan Bunga, Pendapatan Komisi</li>
+        </ul>
+
+        <h3 class="expense">🟥 BEBAN (Expense) </h3>
+        <ul>
+            <li>Beban Gaji, Beban Sewa, Beban Listrik, Beban Perlengkapan, Beban Penyusutan, Beban Asuransi, Beban Iklan, Beban Pajak</li>
+        </ul>
+    </div>
+    <hr>
+
+    <div class="animated-section">
+        <h2>B. Aturan Dasar Posisi Debit dan Kredit ⚖</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Kelompok Akun</th>
+                    <th>Jika Bertambah (+)</th>
+                    <th>Jika Berkurang (-)</th>
+                    <th>Posisi Saldo Normal</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr class="aset">
+                    <td>🟩 ASET (Assets)</td>
+                    <td><b>DEBET</b></td>
+                    <td>KREDIT</td>
+                    <td>DEBET</td>
+                </tr>
+                <tr class="liabilities">
+                    <td>🟧 KEWAJIBAN (Liabilities / Payable)</td>
+                    <td>KREDIT</td>
+                    <td><b>DEBET</b></td>
+                    <td>KREDIT</td>
+                </tr>
+                <tr class="equity">
+                    <td>🟦 MODAL (Capital / Equity)</td>
+                    <td><b>KREDIT</b></td>
+                    <td>DEBET</td>
+                    <td>KREDIT</td>
+                </tr>
+                <tr class="revenue">
+                    <td>🟨 PENDAPATAN (Revenue)</td>
+                    <td><b>KREDIT</b></td>
+                    <td>DEBET</td>
+                    <td>KREDIT</td>
+                </tr>
+                <tr class="expense">
+                    <td>🟥 BEBAN (Expense)</td>
+                    <td><b>DEBET</b></td>
+                    <td>KREDIT</td>
+                    <td>DEBET</td>
+                </tr>
+                <tr>
+                    <td>⚪ PRIVE (Drawing)</td>
+                    <td><b>DEBET</b></td>
+                    <td>KREDIT</td>
+                    <td>DEBET</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p class="note">💡 <b>Ingat Jembatan Keledai:</b> <br>
+        *HARTA, BEBAN, PRIVE* *(HBP)* bertambah di *DEBET*. <br>
+        *UTANG, MODAL, PENDAPATAN* *(UMP)* bertambah di *KREDIT*.
+        </p>
+    </div>
+    <hr>
+
+    <div class="animated-section">
+        <h2>C. Contoh Soal Jurnal Umum & Pengerjaan 📝</h2>
+
+        <div class="example-box">
+            <h4>Contoh Transaksi:</h4>
+            <p>Pada tanggal 5 November, perusahaan membayar sewa kantor untuk bulan ini sebesar Rp 1.500.000 secara tunai.</p>
+            
+            <h4>Analisis:</h4>
+            <ul>
+                <li>Akun yang terpengaruh: *Beban Sewa* dan *Kas*.</li>
+                <li>*Beban Sewa* (kelompok Beban) *bertambah* (aturan: Beban bertambah di *DEBET*).</li>
+                <li>*Kas* (kelompok Aset) *berkurang* karena dibayar tunai (aturan: Aset berkurang di *KREDIT*).</li>
+            </ul>
+
+            <h4>Jurnal Umum:</h4>
+            <pre class="jurnal">
+Tanggal | Nama Akun | Ref | Debit (Rp) | Kredit (Rp)
+---|---|---|---|---
+5 Nov | Beban Sewa | - | 1.500.000 | -
+ | Kas | - | - | 1.500.000
+            </pre>
+        </div>
+        
+        <div class="example-box">
+            <h4>Contoh Transaksi Lain:</h4>
+            <p>Perusahaan memberikan jasa kepada pelanggan senilai Rp 5.000.000 dan pembayarannya akan diterima bulan depan (secara kredit).</p>
+            
+            <h4>Analisis:</h4>
+            <ul>
+                <li>Akun yang terpengaruh: *Piutang Usaha* dan *Pendapatan Jasa*.</li>
+                <li>*Piutang Usaha* (kelompok Aset) *bertambah* karena akan menerima uang (aturan: Aset bertambah di *DEBET*).</li>
+                <li>*Pendapatan Jasa* (kelompok Pendapatan) *bertambah* (aturan: Pendapatan bertambah di *KREDIT*).</li>
+            </ul>
+
+            <h4>Jurnal Umum:</h4>
+            <pre class="jurnal">
+Tanggal | Nama Akun | Ref | Debit (Rp) | Kredit (Rp)
+---|---|---|---|---
+5 Nov | Piutang Usaha | - | 5.000.000 | -
+ | Pendapatan Jasa | - | - | 5.000.000
+            </pre>
+        </div>
+    </div>
+    <hr>
+
+    <div class="animated-section quiz-section">
+        <h2>D. Kuis Interaktif: Menguji Aturan Debit Kredit! 🚀</h2>
+        <p style="text-align: center; color: #d32f2f; font-weight: bold;">Pilih Jawaban A (Debet) atau B (Kredit) untuk posisi akun yang BERTAMBAH.</p>
+        
+        <form id="quizForm">
+            </form>
+        
+        <div class="quiz-buttons">
+            <button type="button" id="scoreButton">Lihat Skor! </button>
+            <button type="button" id="refreshButton">Soal Baru / Ulangi 🔄</button>
+        </div>
+
+        <div id="quizResult"></div>
+    </div>
+
+    <footer>
+        MUHAMMAD CHAIRUN NAFI.
+    </footer>
+
+</div>
+
+<script>
+    /* ----------------------------------- */
+    /* JAVASCRIPT CODE            */
+    /* ----------------------------------- */
+    
+    // --- Data Kuis ---
+    const allQuestions = [
+        { q: "Kas (Aset) bertambah di...", a: "A", r: "DEBET" }, // A
+        { q: "Utang Usaha (Kewajiban) bertambah di...", a: "B", r: "KREDIT" }, // B
+        { q: "Modal Pemilik (Ekuitas) bertambah di...", a: "B", r: "KREDIT" }, // B
+        { q: "Beban Gaji (Beban) bertambah di...", a: "A", r: "DEBET" }, // A
+        { q: "Pendapatan Jasa (Pendapatan) bertambah di...", a: "B", r: "KREDIT" }, // B
+        { q: "Piutang Usaha (Aset) bertambah di...", a: "A", r: "DEBET" }, // A
+        { q: "Prive (Kontra Ekuitas) bertambah di...", a: "A", r: "DEBET" }, // A
+        { q: "Utang Bank (Kewajiban) bertambah di...", a: "B", r: "KREDIT" }, // B
+        { q: "Peralatan (Aset) bertambah di...", a: "A", r: "DEBET" }, // A
+        { q: "Pendapatan Diterima di Muka (Kewajiban) bertambah di...", a: "B", r: "KREDIT" }, // B
+        { q: "Beban Sewa (Beban) bertambah di...", a: "A", r: "DEBET" }, // A
+        { q: "Akumulasi Penyusutan (Kontra Aset) bertambah di...", a: "B", r: "KREDIT" }, // B
+        { q: "Penjualan (Pendapatan) bertambah di...", a: "B", r: "KREDIT" }, // B
+        { q: "Persediaan (Aset) bertambah di...", a: "A", r: "DEBET" }, // A
+    ];
+
+    let currentQuestions = [];
+    const quizForm = document.getElementById('quizForm');
+    const scoreButton = document.getElementById('scoreButton');
+    const refreshButton = document.getElementById('refreshButton');
+    const quizResult = document.getElementById('quizResult');
+
+    // --- Fungsi Utama Kuis ---
+
+    // 1. Ambil 10 Soal Acak
+    function getRandomQuestions(num) {
+        // Acak array dan ambil 10 teratas
+        return allQuestions.sort(() => 0.5 - Math.random()).slice(0, num);
+    }
+
+    // 2. Tampilkan Soal
+    function renderQuiz() {
+        currentQuestions = getRandomQuestions(10); // Ambil 10 soal baru
+        quizForm.innerHTML = ''; // Kosongkan form
+
+        currentQuestions.forEach((q, index) => {
+            const qElement = document.createElement('div');
+            qElement.classList.add('question');
+            qElement.innerHTML = `
+                <p>Soal ${index + 1}. ${q.q}</p>
+                <div class="options">
+                    <label>
+                        <input type="radio" name="q${index}" value="A"> A. DEBET
+                    </label>
+                    <label>
+                        <input type="radio" name="q${index}" value="B"> B. KREDIT
+                    </label>
+                </div>
+            `;
+            quizForm.appendChild(qElement);
+        });
+
+        quizResult.style.opacity = 0; // Sembunyikan hasil
+        quizResult.innerHTML = '';
+    }
+
+    // 3. Hitung Skor
+    function calculateScore() {
+        let score = 0;
+        const answers = [];
+        let allAnswered = true;
+
+        currentQuestions.forEach((q, index) => {
+            const selectedOption = document.querySelector(input[name="q${index}"]:checked);
+            const questionElement = document.querySelector(.question:nth-child(${index + 1}));
+            
+            questionElement.style.border = '1px solid #cfd8dc'; // Reset border
+
+            if (selectedOption) {
+                const isCorrect = selectedOption.value === q.a;
+                if (isCorrect) {
+                    score++;
+                    questionElement.style.border = '2px solid #4caf50'; // Hijau jika benar
+                } else {
+                    questionElement.style.border = '2px solid #f44336'; // Merah jika salah
+                }
+            } else {
+                allAnswered = false;
+                questionElement.style.border = '2px dashed #ff9800'; // Kuning jika belum dijawab
+            }
+        });
+
+        if (!allAnswered) {
+            quizResult.style.backgroundColor = '#fff3e0';
+            quizResult.style.color = '#ff9800';
+            quizResult.innerHTML = '⚠ *Belum semua soal dijawab!* Soal yang belum dijawab ditandai garis kuning.';
+            quizResult.style.opacity = 1;
+            return;
+        }
+
+        const percentage = (score / currentQuestions.length) * 100;
+        let resultText = `
+            🎉 *Skor Anda: ${score} / ${currentQuestions.length} (${percentage.toFixed(0)}%)* 🎉<br><br>
+        `;
+
+        // Tambahkan feedback
+        if (score === currentQuestions.length) {
+            resultText += '*Hebat! Anda menguasai aturan Debit dan Kredit!* 🌟';
+            quizResult.style.backgroundColor = '#e8f5e9';
+            quizResult.style.color = '#388e3c';
+        } else if (score >= 7) {
+            resultText += '*Kerja Bagus! Sudah mendekati sempurna.* 👍';
+            quizResult.style.backgroundColor = '#fff9c4';
+            quizResult.style.color = '#fbc02d';
+        } else {
+            resultText += '*Terus Berlatih! Cek lagi jawaban yang salah (ditandai merah).* 🙏';
+            quizResult.style.backgroundColor = '#fce4ec';
+            quizResult.style.color = '#e91e63';
+        }
+
+        quizResult.innerHTML = resultText;
+        quizResult.style.opacity = 1;
+    }
+
+    // --- Fungsi Animasi (Intersection Observer) ---
+    function setupAnimations() {
+        const animatedElements = document.querySelectorAll('.animated-section');
+        
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = 1;
+                    entry.target.style.animation = fadeInUp 1s ease-out;
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+
+        animatedElements.forEach(element => {
+            observer.observe(element);
+        });
+    }
+
+    // --- Inisialisasi ---
+    document.addEventListener('DOMContentLoaded', () => {
+        renderQuiz(); // Muat kuis pertama kali
+        setupAnimations(); // Aktifkan animasi
+
+        // Event Listeners untuk Tombol Kuis
+        scoreButton.addEventListener('click', calculateScore);
+        refreshButton.addEventListener('click', renderQuiz);
+    });
+</script>
+
+</body>
+</html>
